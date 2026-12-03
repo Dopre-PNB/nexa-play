@@ -58,15 +58,11 @@
   top: 48px;
   z-index: 1;
   display: block;
-  width: 180px;
+  width: 128px;
   height: 48px;
 }
 .auth-brand img {
   display: block;
-  width: 180px;
-  height: 48px;
-  object-fit: contain;
-  object-position: left center;
 }
 .story-ring {
   position: absolute;
@@ -535,11 +531,11 @@
   .auth-brand {
     left: 24px;
     top: 24px;
-    width: 150px;
+    width: 107px;
     height: 40px;
   }
   .auth-brand img {
-    width: 150px;
+    width: 107px;
     height: 40px;
   }
   .auth-story::before {

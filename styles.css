@@ -128,12 +128,16 @@ p {
   flex: none;
   display: inline-flex;
   align-items: center;
-}
-.brand img {
   width: 180px;
+}
+.brand img,
+.footer-brand img,
+.auth-brand img,
+.account-brand img {
+  width: 128px;
   height: 48px;
-  object-fit: contain;
-  object-position: left center;
+  object-fit: cover;
+  object-position: center 55%;
 }
 .main-nav {
   display: flex;
@@ -497,10 +501,6 @@ p {
   max-width: 355px;
 }
 .footer-brand img {
-  width: 180px;
-  height: 48px;
-  object-fit: contain;
-  object-position: left center;
   margin-bottom: 18px;
 }
 .footer-brand p {
@@ -730,7 +730,7 @@ p {
   .header-inner {
     gap: 20px;
   }
-  .brand img {
+  .brand {
     width: 160px;
   }
   .header-actions .btn {
@@ -800,7 +800,7 @@ p {
   .header-actions {
     display: none;
   }
-  .brand img {
+  .brand {
     width: 170px;
   }
   .mobile-menu {
@@ -954,8 +954,11 @@ p {
   .header-inner {
     min-height: 76px;
   }
-  .brand img {
+  .brand {
     width: 155px;
+  }
+  .brand img {
+    width: 112px;
     height: 42px;
   }
   .mobile-menu summary {
@@ -1094,7 +1097,7 @@ p {
     max-width: 320px;
   }
   .footer-brand img {
-    width: 165px;
+    width: 117px;
     height: 44px;
     margin-bottom: 14px;
   }
