@@ -133,6 +133,7 @@ p {
   width: 180px;
   height: 48px;
   object-fit: contain;
+  object-position: left center;
 }
 .main-nav {
   display: flex;
@@ -499,6 +500,7 @@ p {
   width: 180px;
   height: 48px;
   object-fit: contain;
+  object-position: left center;
   margin-bottom: 18px;
 }
 .footer-brand p {
